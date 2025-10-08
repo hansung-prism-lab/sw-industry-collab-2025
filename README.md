@@ -24,27 +24,27 @@ Social media has emerged as a critical data source for extracting consumer insig
 
 ## Repository Structure
 
-| File / Folder         | Description                         |
-| --------------------- | ----------------------------------- |
-| bert_main.py          | BERT embedding extraction script    |
-| main.py               | Model training and saving script    |
-| streamlit_main.py     | Streamlit web application           |
-| data/                 | Data directory                      |
-| ├─ final_data.pkl     | Data after embedding extraction     |
-| └─ data.csv           | Pre-processed data                  |
-| models/               | Saved models and encoders           |
-| utils/                | Utility functions                   |
-| ├─ model.py           | Model-related functions             |
-| ├─ path.py            | Path configuration                  |
-| ├─ streamlit_utils.py | Streamlit helper functions          |
-| └─ utils.py           | General utility functions           |
-| Dockerfile            | Docker image setup                  |
-| compose.yml           | Docker Compose configuration        |
-| requirements.txt      | Python dependencies                 |
-| README.md             | Project description and usage guide |
-
+```bash
+├── bert_main.py          # BERT embedding extraction script
+├── main.py               # Model training and saving script
+├── streamlit_main.py     # Streamlit web application
+├── data/                 # Data directory
+│   ├── final_data.pkl    # Data after embedding extraction
+│   └── data.csv          # Pre-processed data
+├── models/               # Saved models and encoders
+├── utils/                # Utility functions
+│   ├── model.py          # Model-related functions
+│   ├── path.py           # Path configuration
+│   ├── streamlit_utils.py# Streamlit helper functions
+│   └── utils.py          # General utility functions
+├── Dockerfile            # Docker image setup
+├── compose.yml           # Docker Compose configuration
+├── requirements.txt      # Python dependencies
+└── README.md             # Project description and usage guide
+```
 
 ## System Architecture
+
 ```mermaid
 flowchart TD
     A[User-Written Text] --> EMB
@@ -149,4 +149,5 @@ streamlit run streamlit_main.py
 
 ----
 
-Last Update Date: September 19, 2025 
+Last Update Date: October 9, 2025 
+
